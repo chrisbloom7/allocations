@@ -11,6 +11,11 @@ This is a Ruby on Rails 8 application that allows users to allocate prorated fun
 
 ## 📦 Installation
 
+### Prerequisites
+
+- Ruby 3.4.1 (see `.ruby-version`)
+- Node.js with npm (installs the DaisyUI package used by Tailwind)
+
 ### 1️⃣ Clone the Repository
 
 ```shell
@@ -22,7 +27,7 @@ cd allocations
 
 ```shell
 bundle install
-npm install # or yarn install
+npm install
 ```
 
 ### 3️⃣ Start the Server
