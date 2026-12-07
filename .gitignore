@@ -37,3 +37,6 @@
 !/app/assets/builds/.keep
 
 /config/credentials/production.key
+
+# Ignore npm packages (reinstall with `npm install`)
+/node_modules
