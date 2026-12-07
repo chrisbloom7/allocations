@@ -379,6 +379,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   kamal
+  minitest (~> 5.25)
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.1)
