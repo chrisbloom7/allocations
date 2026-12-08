@@ -388,6 +388,7 @@ DEPENDENCIES
   debug
   importmap-rails
   jbuilder
+  json (~> 2.10)
   kamal
   minitest (~> 5.25)
   propshaft
