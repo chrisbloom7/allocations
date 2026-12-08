@@ -63,7 +63,7 @@ end
 
 group :test do
   # Rails 8.0 does not support Minitest 6 (railties' test runner breaks, and minitest/mock was removed)
-  gem "minitest", "~> 5.25"
+  gem "minitest", "~> 6.1"
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
   gem "selenium-webdriver"
