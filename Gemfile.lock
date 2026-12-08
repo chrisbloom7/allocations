@@ -155,7 +155,9 @@ GEM
     marcel (1.0.4)
     matrix (0.4.2)
     mini_mime (1.1.5)
-    minitest (5.25.5)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     msgpack (1.8.7)
     net-imap (0.6.8)
       date
@@ -390,7 +392,7 @@ DEPENDENCIES
   jbuilder
   json (~> 2.10)
   kamal
-  minitest (~> 5.25)
+  minitest (~> 6.1)
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.1)
